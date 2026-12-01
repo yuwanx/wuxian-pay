@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh_CN">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no"
+  />
+  <meta content="yes" name="apple-mobile-web-app-capable" />
+  <meta content="telephone=no" name="format-detection" />
+  <meta content="black" name=" apple-mobile-web-app-status-bar-style" />
+  <title>商户封禁提示</title>
+  <style>
+    /* 基础重置样式（保留原有核心重置） */
+    .icon, article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+      display: block;
+    }
+    abbr, address, article, aside, audio, b, blockquote, body, canvas, caption, cite, code, dd, del, details, dfn, div, dl, dt, em, fieldset, figcaption, figure, footer, form, h1, h2, h3, h4, h5, h6, header, hgroup, html, i, iframe, img, ins, kbd, label, legend, li, mark, menu, nav, object, ol, p, pre, q, samp, section, small, span, strong, sub, summary, sup, table, tbody, td, tfoot, th, thead, time, tr, ul, var, video {
+      font-size: 100%;
+      margin: 0;
+      padding: 0;
+      vertical-align: baseline;
+      border: 0;
+      outline: 0;
+      background: 0 0;
+    }
+    body, html {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      background-color: #fff;
+    }
+    body {
+      font-family: "Helvetica Neue", Helvetica, STHeiTi, sans-serif;
+      line-height: 1.5;
+    }
+    ol, ul {
+      list-style: none;
+    }
+    blockquote, q {
+      quotes: none;
+    }
+    blockquote:after, blockquote:before, q:after, q:before {
+      content: "";
+      content: none;
+    }
+    table {
+      border-spacing: 0;
+      border-collapse: collapse;
+    }
+    a, button, input {
+      -webkit-tap-highlight-color: transparent;
+    }
+    a, img {
+      -webkit-touch-callout: none;
+    }
+    html {
+      font-size: 16px;
+    }
+
+    /* 核心样式调整 */
+    .container {
+      max-width: 600px;
+      margin: 6rem auto 0;
+      padding: 0 1.5rem;
+      text-align: center;
+    }
+    .icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto;
+      opacity: 0.8;
+    }
+    .title {
+      font-size: 1.25rem;
+      color: #333;
+      margin-top: 28px;
+      font-weight: 600;
+    }
+    .info-text {
+      font-size: 0.875rem;
+      line-height: 1.6;
+      margin-top: 1rem;
+      color: #666;
+      padding: 0 0.5rem;
+    }
+    /* 协议链接样式 */
+    .info-text a {
+      color: #2771bd;
+      text-decoration: none;
+    }
+    .info-text a:hover {
+      text-decoration: underline;
+    }
+    /* 按钮容器 */
+    .btn-group {
+      margin-top: 2rem;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    /* 通用按钮样式 */
+    .action-btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    /* 查看协议按钮 */
+    .btn-protocol {
+      background-color: #f5f7fa;
+      color: #2771bd;
+      border: 1px solid #2771bd;
+    }
+    .btn-protocol:hover {
+      background-color: #e8edf3;
+    }
+    /* 申诉按钮 */
+    .btn-appeal {
+      background-color: #2771bd;
+      color: #fff;
+      border: 1px solid #2771bd;
+    }
+    .btn-appeal:hover {
+      background-color: #1e5a99;
+    }
+    a, a:link, a:visited, a:hover, a:active {
+    text-decoration: none;
+    color: inherit;
+    }
+  </style>
+</head>
+<body>
+  <div class="main" id="main">
+    <div class="container" id="container">
+      <!-- 图标区域 -->
+      <div class="picon">
+        <img src="../assets/error.png" class="icon" alt="禁用提示图标" />
+      </div>
+      <!-- 标题 -->
+      <h3 class="title">商户账号已被禁用</h3>
+      <!-- 核心提示文案 -->
+      <p class="info-text" id="info">
+        你的商户由于违反相关法律法规与《<a href="../index.php?mod=agreement">用户协议</a>》，已被禁用！
+      </p>
+      <!-- 新增跳转按钮区域 -->
+      <div class="btn-group">
+        <a href="mod=agreement" class="action-btn btn-protocol">返回主页</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

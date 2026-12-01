@@ -1,0 +1,40 @@
+# Local configuration and credentials
+.env*
+!.env.example
+**/INSTALL-CREDENTIALS.txt
+**/*private*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+/private/*
+!/private/trust/
+/private/trust/*
+!/private/trust/README.md
+
+# Runtime storage and local backups
+/www/data/*
+/www/includes/cache/
+/www/includes/logs/
+/www/assets/uploads/
+/backups/
+*.log
+*.bak
+*.sql.gz
+*.sql.zip
+*.db
+*.sqlite
+*.sqlite3
+
+# Local tooling
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated test output
+/tests/legacy-repro.json
+/reports/

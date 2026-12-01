@@ -1,0 +1,201 @@
+[
+    {
+        "name": "支付宝直付通",
+        "code": "alipay_direct",
+        "type": "alipay",
+        "plugin": "alipayd",
+        "form_config": {
+            "groups": [
+                {
+                    "title": "基本信息",
+                    "fields": [
+                        {"name": "mch_name", "label": "商户名称", "type": "text", "required": true, "placeholder": "请输入营业执照上的商户名称"},
+                        {"name": "mch_shortname", "label": "商户简称", "type": "text", "required": true, "placeholder": "支付时显示的名称，建议8个字以内"},
+                        {"name": "contact_name", "label": "联系人姓名", "type": "text", "required": true},
+                        {"name": "contact_phone", "label": "联系人手机", "type": "text", "required": true, "pattern": "^1[3-9]\\d{9}$"},
+                        {"name": "contact_email", "label": "联系邮箱", "type": "email", "required": true},
+                        {"name": "service_phone", "label": "客服电话", "type": "text", "required": false}
+                    ]
+                },
+                {
+                    "title": "经营信息",
+                    "fields": [
+                        {"name": "business_type", "label": "商户类型", "type": "select", "required": true, "options": [{"value": "0", "label": "个体工商户"}, {"value": "1", "label": "企业"}]},
+                        {"name": "business_license", "label": "营业执照号", "type": "text", "required": true},
+                        {"name": "license_img", "label": "营业执照照片", "type": "image", "required": true},
+                        {"name": "category", "label": "经营类目", "type": "select", "required": true, "options": [{"value": "餐饮", "label": "餐饮"}, {"value": "零售", "label": "零售"}, {"value": "生活服务", "label": "生活服务"}, {"value": "娱乐", "label": "娱乐"}, {"value": "其他", "label": "其他"}]},
+                        {"name": "province", "label": "省份", "type": "text", "required": true},
+                        {"name": "city", "label": "城市", "type": "text", "required": true},
+                        {"name": "district", "label": "区县", "type": "text", "required": true},
+                        {"name": "address", "label": "详细地址", "type": "text", "required": true}
+                    ]
+                },
+                {
+                    "title": "法人信息",
+                    "fields": [
+                        {"name": "legal_name", "label": "法人姓名", "type": "text", "required": true},
+                        {"name": "legal_idcard", "label": "法人身份证号", "type": "text", "required": true},
+                        {"name": "legal_idcard_front", "label": "身份证正面", "type": "image", "required": true},
+                        {"name": "legal_idcard_back", "label": "身份证反面", "type": "image", "required": true}
+                    ]
+                },
+                {
+                    "title": "结算信息",
+                    "fields": [
+                        {"name": "bank_name", "label": "开户银行", "type": "select", "required": true, "options": [{"value": "工商银行", "label": "工商银行"}, {"value": "农业银行", "label": "农业银行"}, {"value": "中国银行", "label": "中国银行"}, {"value": "建设银行", "label": "建设银行"}, {"value": "交通银行", "label": "交通银行"}, {"value": "招商银行", "label": "招商银行"}, {"value": "民生银行", "label": "民生银行"}, {"value": "浦发银行", "label": "浦发银行"}, {"value": "兴业银行", "label": "兴业银行"}, {"value": "其他", "label": "其他"}]},
+                        {"name": "bank_account", "label": "银行账号", "type": "text", "required": true},
+                        {"name": "bank_holder", "label": "开户名", "type": "text", "required": true}
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "微信支付收付通",
+        "code": "wechat_pay",
+        "type": "wechat",
+        "plugin": "wxpaynp",
+        "form_config": {
+            "groups": [
+                {
+                    "title": "基本信息",
+                    "fields": [
+                        {"name": "mch_name", "label": "商户名称", "type": "text", "required": true, "placeholder": "请输入营业执照上的商户名称"},
+                        {"name": "mch_shortname", "label": "商户简称", "type": "text", "required": true, "placeholder": "支付时显示的名称"},
+                        {"name": "contact_name", "label": "联系人姓名", "type": "text", "required": true},
+                        {"name": "contact_phone", "label": "联系人手机", "type": "text", "required": true},
+                        {"name": "contact_email", "label": "联系邮箱", "type": "email", "required": true}
+                    ]
+                },
+                {
+                    "title": "经营信息",
+                    "fields": [
+                        {"name": "business_type", "label": "商户类型", "type": "select", "required": true, "options": [{"value": "0", "label": "个体工商户"}, {"value": "1", "label": "企业"}]},
+                        {"name": "business_license", "label": "营业执照号", "type": "text", "required": true},
+                        {"name": "license_img", "label": "营业执照照片", "type": "image", "required": true},
+                        {"name": "category", "label": "经营类目", "type": "text", "required": true},
+                        {"name": "province", "label": "省份", "type": "text", "required": true},
+                        {"name": "city", "label": "城市", "type": "text", "required": true},
+                        {"name": "district", "label": "区县", "type": "text", "required": true},
+                        {"name": "address", "label": "详细地址", "type": "text", "required": true}
+                    ]
+                },
+                {
+                    "title": "法人信息",
+                    "fields": [
+                        {"name": "legal_name", "label": "法人姓名", "type": "text", "required": true},
+                        {"name": "legal_idcard", "label": "法人身份证号", "type": "text", "required": true},
+                        {"name": "legal_idcard_front", "label": "身份证正面", "type": "image", "required": true},
+                        {"name": "legal_idcard_back", "label": "身份证反面", "type": "image", "required": true}
+                    ]
+                },
+                {
+                    "title": "结算信息",
+                    "fields": [
+                        {"name": "bank_name", "label": "开户银行", "type": "select", "required": true, "options": [{"value": "工商银行", "label": "工商银行"}, {"value": "农业银行", "label": "农业银行"}, {"value": "中国银行", "label": "中国银行"}, {"value": "建设银行", "label": "建设银行"}, {"value": "交通银行", "label": "交通银行"}, {"value": "招商银行", "label": "招商银行"}, {"value": "其他", "label": "其他"}]},
+                        {"name": "bank_account", "label": "银行账号", "type": "text", "required": true},
+                        {"name": "bank_holder", "label": "开户名", "type": "text", "required": true}
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "支付宝服务商",
+        "code": "alipay_isv",
+        "type": "alipay",
+        "plugin": "alipayisv",
+        "form_config": {
+            "groups": [
+                {
+                    "title": "基本信息",
+                    "fields": [
+                        {"name": "mch_name", "label": "商户名称", "type": "text", "required": true},
+                        {"name": "mch_shortname", "label": "商户简称", "type": "text", "required": true},
+                        {"name": "contact_name", "label": "联系人姓名", "type": "text", "required": true},
+                        {"name": "contact_phone", "label": "联系人手机", "type": "text", "required": true},
+                        {"name": "contact_email", "label": "联系邮箱", "type": "email", "required": true}
+                    ]
+                },
+                {
+                    "title": "经营信息",
+                    "fields": [
+                        {"name": "business_type", "label": "商户类型", "type": "select", "required": true, "options": [{"value": "0", "label": "个体工商户"}, {"value": "1", "label": "企业"}]},
+                        {"name": "business_license", "label": "营业执照号", "type": "text", "required": true},
+                        {"name": "license_img", "label": "营业执照照片", "type": "image", "required": true},
+                        {"name": "province", "label": "省份", "type": "text", "required": true},
+                        {"name": "city", "label": "城市", "type": "text", "required": true},
+                        {"name": "district", "label": "区县", "type": "text", "required": true},
+                        {"name": "address", "label": "详细地址", "type": "text", "required": true}
+                    ]
+                },
+                {
+                    "title": "法人信息",
+                    "fields": [
+                        {"name": "legal_name", "label": "法人姓名", "type": "text", "required": true},
+                        {"name": "legal_idcard", "label": "法人身份证号", "type": "text", "required": true},
+                        {"name": "legal_idcard_front", "label": "身份证正面", "type": "image", "required": true},
+                        {"name": "legal_idcard_back", "label": "身份证反面", "type": "image", "required": true}
+                    ]
+                },
+                {
+                    "title": "结算信息",
+                    "fields": [
+                        {"name": "bank_name", "label": "开户银行", "type": "text", "required": true},
+                        {"name": "bank_account", "label": "银行账号", "type": "text", "required": true},
+                        {"name": "bank_holder", "label": "开户名", "type": "text", "required": true}
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "微信支付服务商",
+        "code": "wechat_isv",
+        "type": "wechat",
+        "plugin": "wxpayisv",
+        "form_config": {
+            "groups": [
+                {
+                    "title": "基本信息",
+                    "fields": [
+                        {"name": "mch_name", "label": "商户名称", "type": "text", "required": true},
+                        {"name": "mch_shortname", "label": "商户简称", "type": "text", "required": true},
+                        {"name": "contact_name", "label": "联系人姓名", "type": "text", "required": true},
+                        {"name": "contact_phone", "label": "联系人手机", "type": "text", "required": true},
+                        {"name": "contact_email", "label": "联系邮箱", "type": "email", "required": true}
+                    ]
+                },
+                {
+                    "title": "经营信息",
+                    "fields": [
+                        {"name": "business_type", "label": "商户类型", "type": "select", "required": true, "options": [{"value": "0", "label": "个体工商户"}, {"value": "1", "label": "企业"}]},
+                        {"name": "business_license", "label": "营业执照号", "type": "text", "required": true},
+                        {"name": "license_img", "label": "营业执照照片", "type": "image", "required": true},
+                        {"name": "province", "label": "省份", "type": "text", "required": true},
+                        {"name": "city", "label": "城市", "type": "text", "required": true},
+                        {"name": "district", "label": "区县", "type": "text", "required": true},
+                        {"name": "address", "label": "详细地址", "type": "text", "required": true}
+                    ]
+                },
+                {
+                    "title": "法人信息",
+                    "fields": [
+                        {"name": "legal_name", "label": "法人姓名", "type": "text", "required": true},
+                        {"name": "legal_idcard", "label": "法人身份证号", "type": "text", "required": true},
+                        {"name": "legal_idcard_front", "label": "身份证正面", "type": "image", "required": true},
+                        {"name": "legal_idcard_back", "label": "身份证反面", "type": "image", "required": true}
+                    ]
+                },
+                {
+                    "title": "结算信息",
+                    "fields": [
+                        {"name": "bank_name", "label": "开户银行", "type": "text", "required": true},
+                        {"name": "bank_account", "label": "银行账号", "type": "text", "required": true},
+                        {"name": "bank_holder", "label": "开户名", "type": "text", "required": true}
+                    ]
+                }
+            ]
+        }
+    }
+]
